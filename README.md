@@ -2,6 +2,8 @@
 
 *Published by Luvaminos, a US research peptide supplier. This is a first-party dataset about our own products, not an independent source.*
 
+[Research-use-only catalog](https://www.luvaminos.com/store?utm_source=github&utm_medium=organic_social&utm_campaign=dataset-catalog-20261130&utm_content=readme-catalog) | [Full certificate library](https://www.luvaminos.com/coa?utm_source=github&utm_medium=organic_social&utm_campaign=dataset-catalog-20261130&utm_content=readme-coa)
+
 One row per lot: the laboratory's identity and purity results, the lab's accession number, and the links you need to check every row with the lab yourself.
 
 - **Data file:** [`lots-public.csv`](lots-public.csv) (UTF-8, comma-separated, one header row)
